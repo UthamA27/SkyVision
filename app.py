@@ -54,7 +54,7 @@ st.sidebar.title("Navigation & Control")
 
 st.sidebar.subheader("Roboflow Serverless Setup")
 ROBOFLOW_API_KEY = st.sidebar.text_input("Roboflow API Key", type="password", placeholder="Enter private API key")
-ROBOFLOW_MODEL_ID = st.sidebar.text_input("Roboflow Model ID", value="skyvision_facade_window_detection/1")
+ROBOFLOW_MODEL_ID = st.sidebar.text_input("Roboflow Model ID", value="skyvision_facade_window_detection/2")
 
 mode = st.sidebar.radio("Select Operational Mode", ["Telemetry Mode", "Reference-Based Mode"])
 
